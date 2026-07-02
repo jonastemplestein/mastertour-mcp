@@ -1,0 +1,38 @@
+# Local credentials and auth captures
+.env
+.env.*
+!.env.example
+MASTERTOUR_AUTH.txt
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Dependencies and build output
+node_modules/
+dist/
+.wrangler/
+coverage/
+
+# Reverse-engineering scratch output and third-party app bundles.
+# The public repo keeps the derived client/spec/docs, not downloaded APKs,
+# extracted application code, local databases, or generated demo data.
+artifacts/
+index.js
+.venv*/
+
+# Local agent/editor config
+.claude/
+.codex/
+.cursor/
+.gemini/
+.vscode/
+.zed/
+.mcp.json
+opencode.json
+config/
+
+# OS/editor noise
+.DS_Store
+*.log

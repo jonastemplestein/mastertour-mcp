@@ -1,0 +1,62 @@
+{
+  "desktopLogin": {
+    "enabled": false
+  },
+  "desktopGetUpdatedTables": {
+    "enabled": true,
+    "toolName": "desktop_get_updated_tables",
+    "injectBodyFromAuth": ["accountId", "token", "clientVersion", "tzOffset"],
+    "injectBodyConstants": {},
+    "readOnly": true
+  },
+  "desktopRetrieve": {
+    "enabled": true,
+    "toolName": "desktop_retrieve",
+    "injectBodyFromAuth": ["accountId", "token", "clientVersion", "tzOffset"],
+    "injectBodyConstants": {},
+    "readOnly": true
+  },
+  "desktopRetrieveTree": {
+    "enabled": true,
+    "toolName": "desktop_retrieve_tree",
+    "injectBodyFromAuth": ["accountId", "token", "clientVersion", "tzOffset"],
+    "injectBodyConstants": {},
+    "readOnly": true
+  },
+  "desktopUpdate": {
+    "enabled": true,
+    "toolName": "desktop_update",
+    "injectBodyFromAuth": ["accountId", "token", "clientVersion", "tzOffset"],
+    "injectBodyConstants": {},
+    "readOnly": false
+  },
+  "touringLogin": {
+    "enabled": false
+  },
+  "touringGetOrganizations": {
+    "enabled": true,
+    "toolName": "touring_get_organizations",
+    "readOnly": true
+  },
+  "touringSyncRequestRetrieve": {
+    "enabled": true,
+    "toolName": "touring_sync_request_retrieve",
+    "readOnly": true
+  },
+  "touringSyncRequestStatus": {
+    "enabled": true,
+    "toolName": "touring_sync_request_status",
+    "readOnly": true
+  },
+  "touringSyncRequestUpdate": {
+    "enabled": false
+  },
+  "touringPrivacyRequest": {
+    "enabled": false
+  },
+  "touringGetAttachmentDownloadUrl": {
+    "enabled": true,
+    "toolName": "touring_get_attachment_download_url",
+    "readOnly": true
+  }
+}

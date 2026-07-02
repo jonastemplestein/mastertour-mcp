@@ -1,0 +1,39 @@
+{
+  "name": "mastertour-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript API clients for Eventric Master Tour",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "generate:openapi": "node scripts/generate-openapi.mjs",
+    "check": "npm run generate:openapi && npm run build",
+    "probe:account": "node scripts/probe-account.mjs",
+    "validate:desktop": "node scripts/validate-desktop-api.mjs",
+    "export:james-route": "node scripts/export-james-arthur-map.mjs",
+    "build:james-travel-analyzer": "node scripts/build-james-arthur-travel-analyzer.mjs",
+    "build:james-route-optimizer": "node scripts/build-james-arthur-route-optimizer.mjs",
+    "james-travel-analyzer": "npm run export:james-route && npm run build:james-travel-analyzer",
+    "james-route-optimizer": "npm run export:james-route && npm run build:james-travel-analyzer && npm run build:james-route-optimizer",
+    "mcp:desktop": "tsx scripts/mcp-server.ts desktop",
+    "mcp:readonly": "tsx scripts/mcp-server.ts readonly"
+  },
+  "files": [
+    "dist",
+    "openapi.json",
+    "openapi.desktop.json",
+    "README.md",
+    "MASTERTOUR_DESKTOP_API.md",
+    "RESEARCH.md"
+  ],
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@types/node": "^22.15.18",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3",
+    "zod": "^4.3.6"
+  }
+}
